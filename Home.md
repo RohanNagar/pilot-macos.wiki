@@ -1,0 +1,2 @@
+# Pilot (OS X)
+Pilot is a cloud file management tool for everyone. With Pilot, you can view your photos, videos, and files from Facebook, Twitter, Dropbox, and more all in one place. This wiki includes the design and documentation of the application.
